@@ -1,0 +1,550 @@
+{
+  "accounts": {
+    "bd": [
+      {
+        "uid": "8506562178",
+        "password": "AX_ROMJAN-O6O2QGSD1KJQQLBD8MLKCP8EZX",
+        "name": "BD JSON BOT 1"
+      },
+      {
+        "uid": "8506562376",
+        "password": "AX_ROMJAN-HN9V3WQIV5F9FKUDYQ933ASSHV",
+        "name": "BD JSON BOT 2"
+      },
+      {
+        "uid": "8506562227",
+        "password": "AX_ROMJAN-5GSGJJPOAXESDOWCY179JC06HD",
+        "name": "BD JSON BOT 3"
+      },
+      {
+        "uid": "8506562257",
+        "password": "AX_ROMJAN-E37BOLFU0MVT79AIX4R0OLLWTA",
+        "name": "BD JSON BOT 4"
+      },
+      {
+        "uid": "8506562360",
+        "password": "AX_ROMJAN-9351ZJ9A7AURLCAVCWOXSXOTZG",
+        "name": "BD JSON BOT 5"
+      },
+      {
+        "uid": "8506562211",
+        "password": "AX_ROMJAN-TY1GDS7VJ3ZYRLPFSK36ZCY9XT",
+        "name": "BD JSON BOT 6"
+      },
+      {
+        "uid": "8506562291",
+        "password": "AX_ROMJAN-9OXNB4A6FBL1DHTG8BE7GLRTGP",
+        "name": "BD JSON BOT 7"
+      },
+      {
+        "uid": "8506562413",
+        "password": "AX_ROMJAN-1LMTPJ45CW87EVLIIJNVLDBN7T",
+        "name": "BD JSON BOT 8"
+      },
+      {
+        "uid": "8507599547",
+        "password": "AX_ROMJAN-NUMIYWNAAH48OIU89L21SAAZGM",
+        "name": "BD JSON BOT 9"
+      },
+      {
+        "uid": "8507599607",
+        "password": "AX_ROMJAN-7C7OXU7ZU6W993MTP6FAZ3IW1E",
+        "name": "BD JSON BOT 10"
+      },
+      {
+        "uid": "8507599491",
+        "password": "AX_ROMJAN-NKMT2GCMBFL8AXGALOE35NNAFT",
+        "name": "BD JSON BOT 11"
+      },
+      {
+        "uid": "8507599343",
+        "password": "AX_ROMJAN-N7AT34VRO7KIPH1O8UICL8ZTYK",
+        "name": "BD JSON BOT 12"
+      },
+      {
+        "uid": "8507599628",
+        "password": "AX_ROMJAN-31FSF80UAIR8CJ2KU5ND5SIAI5",
+        "name": "BD JSON BOT 13"
+      },
+      {
+        "uid": "8507599577",
+        "password": "AX_ROMJAN-06WHIA5ESXOUN888BGXEPHMZQD",
+        "name": "BD JSON BOT 14"
+      },
+      {
+        "uid": "8507599555",
+        "password": "AX_ROMJAN-70186Q4W740WR1J64O0TBPBK5Q",
+        "name": "BD JSON BOT 15"
+      },
+      {
+        "uid": "8507599656",
+        "password": "AX_ROMJAN-74J99GB57Q9CNV3E21MBB5FZKB",
+        "name": "BD JSON BOT 16"
+      },
+      {
+        "uid": "8507601144",
+        "password": "AX_ROMJAN-NKNJ5QDVJX0Z54RR10U8JMUBYE",
+        "name": "BD JSON BOT 17"
+      },
+      {
+        "uid": "8507601181",
+        "password": "AX_ROMJAN-YUL2N322JVP7R75QY0H93D8HB1",
+        "name": "BD JSON BOT 18"
+      },
+      {
+        "uid": "8507601193",
+        "password": "AX_ROMJAN-S2ZNZR7S9VC51HWKTYQ3PWVJZJ",
+        "name": "BD JSON BOT 19"
+      },
+      {
+        "uid": "8507601243",
+        "password": "AX_ROMJAN-E7E76NUO7UXXD5WKU48K255FSH",
+        "name": "BD JSON BOT 20"
+      },
+      {
+        "uid": "8507601260",
+        "password": "AX_ROMJAN-1HR3YFP06T0X5ZGQO5CTHU1SQW",
+        "name": "BD JSON BOT 21"
+      },
+      {
+        "uid": "8507601335",
+        "password": "AX_ROMJAN-ISDUCNOJ4J0XOMEQIEBZS8TKZE",
+        "name": "BD JSON BOT 22"
+      },
+      {
+        "uid": "8507601310",
+        "password": "AX_ROMJAN-DORKFM2100Y59C777QVBUQ9SJY",
+        "name": "BD JSON BOT 23"
+      },
+      {
+        "uid": "8507601354",
+        "password": "AX_ROMJAN-SXLKP9YEQDBVIVE9U3QJ6SJ0XK",
+        "name": "BD JSON BOT 24"
+      },
+      {
+        "uid": "8507601362",
+        "password": "AX_ROMJAN-3JDZOHI371ZVA3QGOGC6OGHDVP",
+        "name": "BD JSON BOT 25"
+      },
+      {
+        "uid": "8507601382",
+        "password": "AX_ROMJAN-MR2GLL5TBPUJJL8AT04UUEAM4Z",
+        "name": "BD JSON BOT 26"
+      },
+      {
+        "uid": "8507602880",
+        "password": "AX_ROMJAN-OI0VS9BA1MC6AP6JTWHAKNW0UP",
+        "name": "BD JSON BOT 27"
+      },
+      {
+        "uid": "8507602897",
+        "password": "AX_ROMJAN-ZDTY9J7Y69SLS6R3QSLCYCMVOU",
+        "name": "BD JSON BOT 28"
+      },
+      {
+        "uid": "8507602943",
+        "password": "AX_ROMJAN-2IOVTO5CSMUSXX9JJZSDTBKNPT",
+        "name": "BD JSON BOT 29"
+      },
+      {
+        "uid": "8507603016",
+        "password": "AX_ROMJAN-LAXTC145WC4F9HBQL7POTC0ISU",
+        "name": "BD JSON BOT 30"
+      },
+      {
+        "uid": "8507602970",
+        "password": "AX_ROMJAN-W7IZF92Y7ASQ1FUEDEC8BLNJKH",
+        "name": "BD JSON BOT 31"
+      },
+      {
+        "uid": "8507603042",
+        "password": "AX_ROMJAN-L97MPX8FK8KXKGODTWXC07LSKQ",
+        "name": "BD JSON BOT 32"
+      },
+      {
+        "uid": "8507602997",
+        "password": "AX_ROMJAN-S3BOGH569AMOPAVEFCPK8KC3TP",
+        "name": "BD JSON BOT 33"
+      },
+      {
+        "uid": "8507603019",
+        "password": "AX_ROMJAN-VCAFYZHZ0XQIPX1QV2NYE9G6MJ",
+        "name": "BD JSON BOT 34"
+      },
+      {
+        "uid": "8507603049",
+        "password": "AX_ROMJAN-IR790VTUY466NEU0Y9DEUUVJDH",
+        "name": "BD JSON BOT 35"
+      },
+      {
+        "uid": "8507603095",
+        "password": "AX_ROMJAN-VBNSB2YRINVBWKIFZ6MSYCSK81",
+        "name": "BD JSON BOT 36"
+      },
+      {
+        "uid": "8507604661",
+        "password": "AX_ROMJAN-PZ75YS5G4YS3YJ26OUR45CKJ9A",
+        "name": "BD JSON BOT 37"
+      },
+      {
+        "uid": "8507604711",
+        "password": "AX_ROMJAN-WLFSYSIOCCUSYATKF19ETQAZXO",
+        "name": "BD JSON BOT 38"
+      },
+      {
+        "uid": "8507604709",
+        "password": "AX_ROMJAN-PONXO5JSCG144AK6QQ8HXWDJ71",
+        "name": "BD JSON BOT 39"
+      },
+      {
+        "uid": "8507604742",
+        "password": "AX_ROMJAN-2ZVTGQOTOFEDDL1UDFRSYAJCXY",
+        "name": "BD JSON BOT 40"
+      },
+      {
+        "uid": "8507604788",
+        "password": "AX_ROMJAN-1NCHIUB5Q2C4E1BV7TZGYT5SU8",
+        "name": "BD JSON BOT 41"
+      },
+      {
+        "uid": "8507604823",
+        "password": "AX_ROMJAN-142QY9RD550NTUY1O5G54J6BSL",
+        "name": "BD JSON BOT 42"
+      },
+      {
+        "uid": "8507604807",
+        "password": "AX_ROMJAN-13E4QH8IFKDPBP7YZXXKE1U23B",
+        "name": "BD JSON BOT 43"
+      },
+      {
+        "uid": "8507604829",
+        "password": "AX_ROMJAN-033IHZFS324HDI43JUS77KP2YF",
+        "name": "BD JSON BOT 44"
+      },
+      {
+        "uid": "8507604858",
+        "password": "AX_ROMJAN-7BKR2E0A0E8UGXG6YP361BCCWF",
+        "name": "BD JSON BOT 45"
+      },
+      {
+        "uid": "8507606423",
+        "password": "AX_ROMJAN-XQFS43YJWK9EXJB6I9B7XXVYDX",
+        "name": "BD JSON BOT 46"
+      },
+      {
+        "uid": "8507606442",
+        "password": "AX_ROMJAN-H0IMK16DXJMGBCQVINNVB8CTIH",
+        "name": "BD JSON BOT 47"
+      },
+      {
+        "uid": "8507606448",
+        "password": "AX_ROMJAN-PGBTKSDB6R98VMH4DELGB458Y4",
+        "name": "BD JSON BOT 48"
+      },
+      {
+        "uid": "8507606486",
+        "password": "AX_ROMJAN-H71KYSWJDD4V8W40G48QV5ZVNQ",
+        "name": "BD JSON BOT 49"
+      },
+      {
+        "uid": "8507606489",
+        "password": "AX_ROMJAN-0IZM6QYKN3ISSWC2AD6JKJT0WS",
+        "name": "BD JSON BOT 50"
+      },
+      {
+        "uid": "8507606518",
+        "password": "AX_ROMJAN-FSHNYG8T5A7RBVEKFGO0F009N7",
+        "name": "BD JSON BOT 51"
+      },
+      {
+        "uid": "8507606517",
+        "password": "AX_ROMJAN-XW5KDUTOMGCF0PJ1NNGROM069T",
+        "name": "BD JSON BOT 52"
+      },
+      {
+        "uid": "8507606539",
+        "password": "AX_ROMJAN-FZVNTEBSA6VZBOE90976VCHPIX",
+        "name": "BD JSON BOT 53"
+      },
+      {
+        "uid": "8507606561",
+        "password": "AX_ROMJAN-IAXVXNHR3HRAOZ0OD9B0LXFUO4",
+        "name": "BD JSON BOT 54"
+      },
+      {
+        "uid": "8507606613",
+        "password": "AX_ROMJAN-BRDWHKJ2RP0JPJQQS8SZVUIPAB",
+        "name": "BD JSON BOT 55"
+      },
+      {
+        "uid": "8507606554",
+        "password": "AX_ROMJAN-TVW0BI29POF6KH5N446WE3JTA4",
+        "name": "BD JSON BOT 56"
+      },
+      {
+        "uid": "8507606578",
+        "password": "AX_ROMJAN-61FLET5BOFMBPF5MSJZZ8J7F4Z",
+        "name": "BD JSON BOT 57"
+      },
+      {
+        "uid": "8507608194",
+        "password": "AX_ROMJAN-2ZHNHPHUS05F7NU9562AUXSUG6",
+        "name": "BD JSON BOT 58"
+      },
+      {
+        "uid": "8507608183",
+        "password": "AX_ROMJAN-8RFBH76F9NA15J6GUB052KYM88",
+        "name": "BD JSON BOT 59"
+      },
+      {
+        "uid": "8507608250",
+        "password": "AX_ROMJAN-CB6E97OSYM5SI257SIWYY7CI05",
+        "name": "BD JSON BOT 60"
+      },
+      {
+        "uid": "8507608276",
+        "password": "AX_ROMJAN-KX0WP1OWYGMDHMHU9UIAV1LTK4",
+        "name": "BD JSON BOT 61"
+      },
+      {
+        "uid": "8507608303",
+        "password": "AX_ROMJAN-F15MEU1O7ABLX1HC93YB2UMDMO",
+        "name": "BD JSON BOT 62"
+      },
+      {
+        "uid": "8507608298",
+        "password": "AX_ROMJAN-PZY6DROD8M4YB8PAEIZJGAQ84J",
+        "name": "BD JSON BOT 63"
+      },
+      {
+        "uid": "8507608331",
+        "password": "AX_ROMJAN-FJ5N62GVY1SPQ0ZIKNK5DHA954",
+        "name": "BD JSON BOT 64"
+      },
+      {
+        "uid": "8507610010",
+        "password": "AX_ROMJAN-XX7BUC6FIKECXQ46A9H54BY6QJ",
+        "name": "BD JSON BOT 65"
+      },
+      {
+        "uid": "8507610025",
+        "password": "AX_ROMJAN-31UQC9A3KSC5NHV3WT0NOFG1CW",
+        "name": "BD JSON BOT 66"
+      },
+      {
+        "uid": "8507610020",
+        "password": "AX_ROMJAN-J23DHFCEKB1NI1OJNHT8OOSCPT",
+        "name": "BD JSON BOT 67"
+      },
+      {
+        "uid": "8507610046",
+        "password": "AX_ROMJAN-HN3JQY7J0UWP12F25EFUARDN93",
+        "name": "BD JSON BOT 68"
+      },
+      {
+        "uid": "8507610075",
+        "password": "AX_ROMJAN-OD45L2OQ0BERAR49X6LVYGT4VT",
+        "name": "BD JSON BOT 69"
+      },
+      {
+        "uid": "8507610059",
+        "password": "AX_ROMJAN-IJUYRJS53VKOYFFWAHHBMLI0B1",
+        "name": "BD JSON BOT 70"
+      },
+      {
+        "uid": "8507610080",
+        "password": "AX_ROMJAN-H8SWN076YEFMKLCNZ8WWE879S2",
+        "name": "BD JSON BOT 71"
+      },
+      {
+        "uid": "8507610055",
+        "password": "AX_ROMJAN-SHU7WEJEP0CGN07KCM30GUQMWU",
+        "name": "BD JSON BOT 72"
+      },
+      {
+        "uid": "8507610073",
+        "password": "AX_ROMJAN-9VADKXW5U1SRDQKQZAYHASMON8",
+        "name": "BD JSON BOT 73"
+      },
+      {
+        "uid": "8507610164",
+        "password": "AX_ROMJAN-4Z6I6ZVR1D9LFUA1Q437Z6JVXT",
+        "name": "BD JSON BOT 74"
+      },
+      {
+        "uid": "8507611591",
+        "password": "AX_ROMJAN-AF7XTAM7W6E5KGXGGLARR0LMHK",
+        "name": "BD JSON BOT 75"
+      },
+      {
+        "uid": "8507611663",
+        "password": "AX_ROMJAN-D0HCIB6D8TJ0CTS20SDJT369PC",
+        "name": "BD JSON BOT 76"
+      },
+      {
+        "uid": "8507611655",
+        "password": "AX_ROMJAN-JQF20CCW6OFRA8DXGDZWH8KL0T",
+        "name": "BD JSON BOT 77"
+      },
+      {
+        "uid": "8507611689",
+        "password": "AX_ROMJAN-QF1APFVT81GDYLDDKLVNWVUQ2L",
+        "name": "BD JSON BOT 78"
+      },
+      {
+        "uid": "8507611740",
+        "password": "AX_ROMJAN-45963MXWWXSJZFE8FRQN6MYYF8",
+        "name": "BD JSON BOT 79"
+      },
+      {
+        "uid": "8507611721",
+        "password": "AX_ROMJAN-BAM1OKPNN02GUJSJW2KFLQ8T1Z",
+        "name": "BD JSON BOT 80"
+      },
+      {
+        "uid": "8507611722",
+        "password": "AX_ROMJAN-UQHHULZEMKMOF4B14V0NEBZWN3",
+        "name": "BD JSON BOT 81"
+      },
+      {
+        "uid": "8507611730",
+        "password": "AX_ROMJAN-CZMAJLS1KZE6QI43N9ZF0TJMMV",
+        "name": "BD JSON BOT 82"
+      },
+      {
+        "uid": "8507611756",
+        "password": "AX_ROMJAN-P6RPFG5KBJZOS0QS51HNIH3Q7L",
+        "name": "BD JSON BOT 83"
+      },
+      {
+        "uid": "8507611758",
+        "password": "AX_ROMJAN-YTX76JC4DUHT684O0TC2JQBVTF",
+        "name": "BD JSON BOT 84"
+      },
+      {
+        "uid": "8507611790",
+        "password": "AX_ROMJAN-FJ2II2B8FGKB59VSFT1J070QDK",
+        "name": "BD JSON BOT 85"
+      },
+      {
+        "uid": "8507613346",
+        "password": "AX_ROMJAN-AYMVFES1XXSZUKPIJDR9HSC5AG",
+        "name": "BD JSON BOT 86"
+      },
+      {
+        "uid": "8507613352",
+        "password": "AX_ROMJAN-YEZLKSBFLYWFFJVSLDYZL2IUQ3",
+        "name": "BD JSON BOT 87"
+      },
+      {
+        "uid": "8507613377",
+        "password": "AX_ROMJAN-QNGYR6SOMH0LKB9OEOT6CTYFA0",
+        "name": "BD JSON BOT 88"
+      },
+      {
+        "uid": "8507613468",
+        "password": "AX_ROMJAN-Q6B30LJJLMTPLDZQUL1W35BU6I",
+        "name": "BD JSON BOT 89"
+      },
+      {
+        "uid": "8507613435",
+        "password": "AX_ROMJAN-ABE73NXFY2HV6DAZKWL92LEGYL",
+        "name": "BD JSON BOT 90"
+      },
+      {
+        "uid": "8507613470",
+        "password": "AX_ROMJAN-AI9PLZ186983Q04V8JLL3DTQG5",
+        "name": "BD JSON BOT 91"
+      },
+      {
+        "uid": "8507613438",
+        "password": "AX_ROMJAN-RIOUAQ4N1QUM7A2OX7JKMHB1ZU",
+        "name": "BD JSON BOT 92"
+      },
+      {
+        "uid": "8507613512",
+        "password": "AX_ROMJAN-3HORCAQ0RA8TT2OLDADHQWGUTS",
+        "name": "BD JSON BOT 93"
+      },
+      {
+        "uid": "8507613469",
+        "password": "AX_ROMJAN-A6TG43MAH9YRF4TGSV84Q6QKQF",
+        "name": "BD JSON BOT 94"
+      },
+      {
+        "uid": "8507613538",
+        "password": "AX_ROMJAN-XN6YF8WJD0KDFWQSSB6GLT7GKY",
+        "name": "BD JSON BOT 95"
+      },
+      {
+        "uid": "8507613607",
+        "password": "AX_ROMJAN-E7IX9BBYWZ0JMSE3D50BWPPII7",
+        "name": "BD JSON BOT 96"
+      },
+      {
+        "uid": "8507613569",
+        "password": "AX_ROMJAN-UDKR9IALU0CF3B8W91KVCQW67J",
+        "name": "BD JSON BOT 97"
+      },
+      {
+        "uid": "8507613609",
+        "password": "AX_ROMJAN-6J4QPSL13ZP6P047YQBD455JW6",
+        "name": "BD JSON BOT 98"
+      },
+      {
+        "uid": "8507613587",
+        "password": "AX_ROMJAN-SU7VBA4BT6DP1RN6U9QZR66H0R",
+        "name": "BD JSON BOT 99"
+      },
+      {
+        "uid": "8507613630",
+        "password": "AX_ROMJAN-MF80ICQF7T3NWNVANVYH83X3MK",
+        "name": "BD JSON BOT 100"
+      },
+      {
+        "uid": "8507613571",
+        "password": "AX_ROMJAN-TWQO2RTHW17S5MV1ANBJQJ0ALZ",
+        "name": "BD JSON BOT 101"
+      },
+      {
+        "uid": "8507613652",
+        "password": "AX_ROMJAN-NZFJO3CP2DUTNKVE42LEWU9KY9",
+        "name": "BD JSON BOT 102"
+      },
+      {
+        "uid": "8507615108",
+        "password": "AX_ROMJAN-H661D3TVRT4MDMYZ4UDEXRXDHX",
+        "name": "BD JSON BOT 103"
+      },
+      {
+        "uid": "8507615023",
+        "password": "AX_ROMJAN-VB8MQOFPINOOYPVX9V6MOVRQ4K",
+        "name": "BD JSON BOT 104"
+      },
+      {
+        "uid": "8507615434",
+        "password": "AX_ROMJAN-1FBG1L10X236JJSCOON5MQMYI2",
+        "name": "BD JSON BOT 105"
+      },
+      {
+        "uid": "8507615424",
+        "password": "AX_ROMJAN-UDY5KJ886ZR5RQHK3CWBALYP88",
+        "name": "BD JSON BOT 106"
+      },
+      {
+        "uid": "8507615463",
+        "password": "AX_ROMJAN-SWEY2XSUWOTEOHN7OP2UO3UOJA",
+        "name": "BD JSON BOT 107"
+      },
+      {
+        "uid": "8507621864",
+        "password": "AX_ROMJAN-DGBMPZ4HKD2H8RQIW9BNJIOG0P",
+        "name": "BD JSON BOT 108"
+      }
+    ]
+  },
+  "next_index": {
+    "bd": 0
+  },
+  "json_online_minutes": 10
+}
